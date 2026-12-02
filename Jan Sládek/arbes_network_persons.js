@@ -5968,11 +5968,11 @@ function showNetworkGraph() {
                     {id: 'Kilian',marker: {radius: 20,lineWidth: linewidth, lineColor: line}, color: postava},
 
                     // vedlejší postavy
-                    {id: 'Florian',marker: {radius: 20,lineWidth: linewidth, lineColor: line}, color: postava},
-                    {id: 'dítě',marker: {radius: 20,lineWidth: linewidth, lineColor: line}, color: postava},
-                    {id: 'kočí Martínek',marker: {radius: 20,lineWidth: linewidth, lineColor: line}, color: postava},
-                    //{id: 'Bůh',marker: {radius: 20,lineWidth: linewidth, lineColor: line}, color: postava},
-                    //{id: 'obraz (jeho syna Václava)',marker: {radius: 20,lineWidth: linewidth, lineColor: line}, color: postava},
+                    {id: 'Florian',marker: {radius: 10, lineWidth: linewidth, lineColor: line}, color: postava2},
+                    {id: 'dítě',marker: {radius: 10, lineWidth: linewidth, lineColor: line}, color: postava2},
+                    {id: 'kočí Martínek',marker: {radius: 10, lineWidth: linewidth, lineColor: line}, color: postava2},
+                    //{id: 'Bůh',marker: {radius: 10, lineWidth: linewidth, lineColor: line}, color: postava2},
+                    //{id: 'obraz (jeho syna Václava)',marker: {radius: 10, lineWidth: linewidth, lineColor: line}, color: postava2},
 
 
                     ]
