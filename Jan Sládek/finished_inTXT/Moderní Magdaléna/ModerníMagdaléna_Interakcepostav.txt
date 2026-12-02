@@ -1,0 +1,491 @@
+(muž -> sám k sobě)
+
+muž -> dítě
+muž -> dítě
+muž -> Bůh
+dítě -> matka 
+
+dítě -> muž
+muž -> dítě
+muž -> dítě
+dítě -> muž
+muž -> dítě
+muž -> dítě
+
+dítě -> muž
+muž -> dítě
+dítě -> muž
+muž -> dítě
+muž -> dítě
+
+muž -> Bůh
+
+muž -> obraz (jeho syna)
+
+muž -> dítě
+(muž -> sám k sobě)
+
+
+muž -> Kilian
+Kilian -> muž (pan otec)
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž:
+	Kilian -> Florian
+	Florian -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+
+muž -> Kilian
+muž -> Kilian
+
+
+
+muž -> Florian
+muž -> Florian
+Florian -> muž
+muž -> Florian
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž (pan nadlesní)
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+Florian -> muž
+muž -> Florian
+muž -> Florian
+
+
+(muž -> sám k sobě)
+
+
+
+
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+
+muž -> Kilian
+muž -> Kilian
+
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+
+
+
+doktor -> muž
+muž -> doktor
+doktor -> kočí Martínek
+
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+
+muž -> doktor
+doktor -> muž
+muž -> doktor
+
+doktor -> muž
+muž -> doktor
+doktor -> muž (Podhradský)
+muž -> doktor
+doktor -> muž
+muž -> doktor
+muž -> Kilian
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+
+doktor -> muž
+doktor -> muž
+muž -> doktor
+muž -> doktor
+
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+muž -> Kilian
+Kilian -> muž
+Kilian -> muž
+muž -> Kilian
+
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+
+doktor -> muž
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+
+muž -> Kilian
+muž -> Kilian
+Kilian -> muž
+
+doktor -> muž
+muž -> doktor
+doktor -> muž
+doktor -> muž
+muž -> Kilian
+
+
+(muž -> sám k sobě)
+
+
+
+muž -> postava ve tmě
+muž -> postava ve tmě
+
+muž -> postava ve tmě
+
+
+
+muž -> Evelina
+Evelina -> muž
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+Evelina -> muž
+muž -> Evelina
+
+muž -> Evelina
+Evelina -> muž
+Evelina -> muž
+muž -> Evelina
+muž -> Evelina
+
+Kilian -> doktor
+
+muž -> Evelina
+muž -> Evelina
+
+doktor -> muž
+doktor -> muž
+doktor -> muž
+muž -> doktor
+
+doktor -> Evelina
+muž -> doktor
+doktor -> muž
+muž -> doktor
+muž -> Evelina
+Evelina -> doktor
+doktor -> Evelina
+Evelina -> doktor
+doktor -> Evelina
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> Evelina
+muž -> doktor
+doktor -> muž
+doktor -> muž
+muž -> doktor
+
+Evelina -> muž
+muž -> Evelina
+Evelina -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+doktor -> muž
+muž -> doktor
+muž -> doktor
+Evelina -> doktor
+dítě -> Evelina
+dítě -> muž
+doktor -> muž
+dítě -> muž
+doktor -> muž
+muž -> doktor
+muž -> Evelina
+
+doktor -> muž
+muž -> doktor
+doktor -> muž
