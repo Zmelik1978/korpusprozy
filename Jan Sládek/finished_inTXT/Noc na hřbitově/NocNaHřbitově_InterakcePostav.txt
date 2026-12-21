@@ -1,0 +1,171 @@
+matka -> narrator
+
+
+
+(spolužák -> narrator)
+
+(narrator -> učitel)
+učitel -> narrator
+
+
+kudrnáček -> narrator
+narrator -> kudrnáček
+kudrnáček -> narrator
+
+narrator -> kudrnáček
+narrator -> kudrnáček
+kudrnáček -> narrator
+smíšek -> kudrnáček
+kudrnáček -> smíšek
+smíšek -> kudrnáček
+kudrnáček -> smíšek
+narrator -> smíšek
+smíšek -> narrator, kudrnáček
+
+narrator -> smíšek
+smíšek -> narrator
+
+
+
+narrator -> (flegmatický) čtenář
+čtenář -> narrator
+narrator -> čtenář
+čtenář -> narrator
+čtenář -> narrator
+narrator -> čtenář
+čtenář -> narrator
+narrator -> čtenář
+čtenář -> narrator
+narrator -> čtenář
+čtenář -> narrator
+
+narrator -> čtenář
+čtenář -> narrator
+
+
+
+	čtenář (v dopise) -> čtenářův přítel
+
+	čtenář (v dopise) -> čtenářův bratr
+
+
+
+
+čtenář (samouk) -> narrator
+narrator -> samouk
+samouk -> narrator
+samouk -> narrator
+
+
+
+samouk -> narrator
+narrator -> samouk
+
+
+přítel (samouk) -> narrator
+narrator -> přítel
+přítel -> narrator
+
+přítel -> narrator
+narrator -> přítel
+přítel -> narrator
+narrator -> přítel
+přítel -> narrator
+narrator -> přítel
+přítel -> narrator
+narrator -> přítel
+přítel -> narrator
+
+narrator -> přítel
+
+
+
+Silorad (přítel) -> narrator
+narrator -> Silorad
+Silorad -> narrator
+narrator -> Silorad
+
+
+
+Silorad -> narrator (, přátelé)
+přátelé -> Silorad
+Silorad -> přátelé
+přátelé -> Silorad
+Silorad -> přátelé
+přátelé -> Silorad
+Silorad -> přátelé
+
+artilerista -> všichni (narraor, Silorad, přátelé)
+
+
+
+narrator -> Silorad
+Silorad -> narrator
+narrator -> Silorad
+Silorad -> narrator
+
+narrator -> Silorad
+Silorad -> narrator
+narrator -> Silorad
+Silorad -> narrator
+narrator -> Silorad
+Silorad -> narrator:
+	strážníci -> Silorad
+
+Silorad -> narrator
+
+(
+první hlouček (přátelé) -> poslední hlouček (přátelé)
+poslední hlouček -> první hlouček
+první hlouček -> poslední hlouček
+poslední hlouček -> první hlouček
+)
+
+
+kamarád -> narrator
+
+
+
+narrator -> kamarád
+kamarád -> narrator
+kamarád -> narrator
+
+
+muž -> chlapec (jeden ze synů, pravděpodobně Pepša)
+chlapec -> muž
+muž -> chlapec
+
+muž -> Pepša
+muž -> Pepša
+muž -> Jirka
+
+muž -> kořalka
+
+muž -> synové (= Pepša, Jirka)
+muž -> kořalka
+
+(muž -> sám k sobě)
+
+
+
+narrator -> Silorad
+Silorad -> narrator
+narrator -> Silorad
+Silorad -> narrator
+
+Silorad (ve svých verších) -> narrator:
+	otec -> Jirka
+	otec -> Pepša
+
+	otec -> Jirka
+
+	otec -> Pepša
+	otec -> vodka (kořalka)
+
+	otec -> Pepša
+	otec -> Jirka
+	
+	otec -> kořalka
+
+	otec -> Jirka
+	otec -> kořalka
