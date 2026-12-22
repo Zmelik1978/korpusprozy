@@ -6049,7 +6049,7 @@ function showNetworkGraph() {
                     ["Silorad", "spolužáci"],
                     ["spolužáci", "Silorad"],
                     ["Silorad", "spolužáci"],
-                    ["artilerista", "narraor"],
+                    ["artilerista", "narrator"],
                     ["artilerista", "Silorad"],
                     ["artilerista", "spolužáci"],
                     ["narrator", "Silorad"],
