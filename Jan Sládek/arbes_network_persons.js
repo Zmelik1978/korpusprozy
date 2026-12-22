@@ -6073,7 +6073,7 @@ function showNetworkGraph() {
                     ["kamarád", "narrator"],
                     ["kamarád", "narrator"],
                     ["Silorad", "Pepša"],
-                    ["chlapec", "Silorad"],
+                    ["Pepša", "Silorad"],
                     ["Silorad", "Pepša"],
                     ["Silorad", "Pepša"],
                     ["Silorad", "Pepša"],
